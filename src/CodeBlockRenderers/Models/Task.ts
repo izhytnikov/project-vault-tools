@@ -6,6 +6,6 @@ export default class Task {
     public constructor(folder: string, name: string, project: string) {
         this.folder = folder;
         this.name = name;
-        this.project = project ?? 'No project';
+        this.project = project ?? "No project";
     }
 } 

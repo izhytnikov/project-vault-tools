@@ -1,14 +1,14 @@
 import IProjectVaultToolsSettings from "./Settings/IProjectVaultToolsSettings";
 
 export const CODE_BLOCK_PROCESSORS = {
-    DAY_SUMMARY: 'pvt-day-summary'
-}
+    DAY_SUMMARY: "pvt-day-summary"
+};
 
 export const DEFAULT_SETTINGS: IProjectVaultToolsSettings = {
-    tasksHeadingName: 'To-Do',
-    pathToExcludeFromSummary: 'Tasks/Uncategorized',
+    tasksHeadingName: "To-Do",
+    pathToExcludeFromSummary: "Tasks/Uncategorized",
     groupByProject: false
-}
+};
 
 export const EVENTS = {
     DATAVIEW: {
