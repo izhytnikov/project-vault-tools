@@ -63,8 +63,10 @@ export default class DaySummaryCodeBlockRenderer extends MarkdownRenderChild {
             return;
         }
 
+        // Only include files where `showTasksInSummary` is true (or missing, defaults to true)
         const tasks: Task[] = dataviewApi.pages().file
             .where((file: DataObject) =>
+                (file.frontmatter.showTasksInSummary ?? true) &&
                 file.tasks.some((task: DataObject) =>
                     task.header.subpath === this.#plugin.settings.tasksHeadingName &&
                     task.fullyCompleted &&
