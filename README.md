@@ -21,13 +21,12 @@ Tasks/Specific:
 `The file name is not a valid date string. It should follow the format YYYY-MM-DD.`
 3. Make sure the **Dataview plugin** is installed. Otherwise, this error will appear:
 `The Dataview plugin is not installed or is disabled.`
+4. Make sure that the file containing the task has the `showTasksInSummary` property set to `true` (or left missing, which defaults to `true`). If the file explicitly has `showTasksInSummary` set to `false`, it will not be included in the summary.
 
 ---
 ## Plugin Settings
 You can customize the day summary generation in the **project-vault-tools plugin settings**:
 - **Tasks heading name**: Set the heading that contains tasks for the summary.  
     _Default:_ `To-Do`
-- **Path to exclude from summary**: Set the path to files that should be excluded.  
-    _Default:_ `Tasks/Uncategorized`
 - **Group summary by project**: If enabled, a separate summary block will be displayed for each project.
     _Default:_ `false`
