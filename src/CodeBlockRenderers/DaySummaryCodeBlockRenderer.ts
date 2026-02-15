@@ -63,8 +63,7 @@ export default class DaySummaryCodeBlockRenderer extends MarkdownRenderChild {
             return;
         }
 
-        const pathToExcludeFromSummary = this.#plugin.settings.pathToExcludeFromSummary;
-        const tasks: Task[] = dataviewApi.pages(isEmpty(pathToExcludeFromSummary) ? "" : `-"${pathToExcludeFromSummary}"`).file
+        const tasks: Task[] = dataviewApi.pages().file
             .where((file: DataObject) =>
                 file.tasks.some((task: DataObject) =>
                     task.header.subpath === this.#plugin.settings.tasksHeadingName &&

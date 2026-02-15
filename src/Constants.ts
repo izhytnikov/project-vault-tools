@@ -6,7 +6,6 @@ export const CODE_BLOCK_PROCESSORS = {
 
 export const DEFAULT_SETTINGS: IProjectVaultToolsSettings = {
     tasksHeadingName: "To-Do",
-    pathToExcludeFromSummary: "Tasks/Uncategorized",
     groupByProject: false
 };
 
